@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Welcome to Najwa's Website</title>
+<style>
+
+body{
+  background-image:url('bground6.jpg');
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+  background-size:cover;
+  animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+h2, p {
+  margin: 20px;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color:purple;
+  display: flex;
+  justify-content: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+ul li {
+  float:left;
+}
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 25px 30px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+ul li a:hover {
+  background-color: gray;
+  transform: translateY(-2px);
+}
+
+.square {
+  width: 310px;
+  height: 88px;
+  background: purple;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 34px;
+  transition: all 0.3s ease;
+}
+
+.square:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(128,0,128,0.4);
+}
+
+.container{
+  display: flex;
+  align-items: none;
+  max-width: 1000px;
+  margin: 55px auto;
+  gap: none;
+  margin-left:150px;
+  background-color:#F6F1F8;
+  animation: slideIn 0.8s ease;
+}
+
+@keyframes slideIn {
+  from { 
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to { 
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+p.ex1 {
+  margin-left: 140px;
+}
+h1.ex1 {
+  margin-left: 140px;
+}
+h3.ex1{
+  margin-left:140px;
+}
+ol.ex1{
+  margin-left:140px;
+}
+h2.ex1{
+  margin-left:140px;
+}
+
+.container img {
+  width: 300px;
+  height: 300px;
+  border-radius: 880px;
+  object-fit: cover;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.container img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(128,0,128,0.3);
+}
+
+.text {
+  flex: 1;
+  font-family:sans-serif;
+  line-height: 1.6;
+  background-color:#F6F1F8;
+}
+
+.text h1, .text h2, .text h3 {
+  transition: color 0.3s ease;
+}
+
+.text h1:hover, .text h2:hover, .text h3:hover {
+  color: #9d4edd;
+}
+
+.text ol li {
+  transition: all 0.3s ease;
+}
+
+.text ol li:hover {
+  transform: translateX(5px);
+  color: purple;
+}
+
+.right-link {
+  text-align: right;
+  margin-right: 20px;
+}
+
+.right-link a {
+  display: inline-block;
+  background-color: purple;
+  color: white;
+  padding: 12px 30px;
+  margin: 5px;
+  border: 2px solid purple;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 10px rgba(128,0,128,0.3);
+}
+
+.right-link a:hover {
+  background-color: white;
+  color: purple;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(128,0,128,0.5);
+}
+
+</style>
+</head>
+<body> 
+<ul style="font-family:arial;"><b>
+  <li><a href="homepage.html">Home Page</a></li>
+  <li><a href="aboutme.html">About me</a></li>
+  <li><a href="Experience.html">Experience</a></li>
+  <li><a href="education.html">Education</a></li>
+  <li><a href="family.html">Family</a></li>
+  <li><a href="gallery.html">Gallery</a></li>
+  <li><a href="video.html">Video</a></li>
+</ul>
+<br>
+  
+<div class="square"><i>ABOUT ME</i></div>
+
+<div class="container">
+    <div class="profile">
+    <img  src="mypicture.jpg" alt="My picture" >
+	<h3 style="color:purple; text-align: center; font-family: sans-serif;">PERSONAL INFO &#128204;</h3>
+	    <ol style="font-family:sans-serif;">
+          <li>Birth of date: 3 January 2005</li><br>
+          <li>Email: nazatulnajwan@gmail.com</li><br>
+          <li>Phone: 017-7384105</li><br>
+		  <li>Address: Pontian, Johor, Malaysia</li><br>
+          </ol>
+	</div>
+
+    <div class="text">
+        <h2 class="ex1" style="background-color:#F6F1F8; color: purple;">Hello, I'm</h2>
+		<h1 class="ex1" style="background-color:#F6F1F8; color:purple;">Nurnazatulnajwa binti misnan</h1>
+        <p class="ex1">
+            I come from Pontian, Johor. In my free time, I like to take random pictures or edit videos to produce interesting ones. 
+			Furthermore, I was once asked to be a photographer for my sister's pre-convo pictures. 
+			Apart from that, I am also a final-year student at Universiti Teknologi Mara, Segamat Campus, Johor Branch. My field of study is a diploma in information management for 5 semesters. 
+	    </p>
+		<p class="ex1"> My goal in life is to always strive to be a more responsible individual, think positively, and achieve all my targets. </p>
+      <h3 class="ex1" style="color:purple;"> SKILLS & ABILITIES</h3>
+	   <ol class="ex1">
+          <li>Microsoft Office (Word,Powerpoint,Excel)</li>
+          <li>Problem-solving</li>
+          <li>Desicion-making</li>
+          <li>Good at time management</li>
+		  <li>Willing to learn new skills</li>
+          </ol> 
+		   <h3 class="ex1" style="color:purple;">HOBBIES & INTERETS </h3>
+			 <p class="ex1"><i>&#128722; Shopping</i></p>
+			 <p class="ex1"><i>&#127836; Food hunting</i></p>
+			 <p class="ex1"><i>&#x1F697; Travel</i></p>
+			 <p class="ex1"><i>&#x1F4F7; Take a picture</i></p>
+
+    </div>
+</div>
+
+<div class="right-link">
+<a href="homepage.html">Back</a>
+<a href="experience.html">Next</a>
+</div>
+
+</body>
+</html>

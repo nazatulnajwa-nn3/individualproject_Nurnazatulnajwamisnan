@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="edu" content="width=device-width, initial-scale=1.0">
+<title>Welcome to Najwa's Website</title>
+<style>
+body{
+  background-image:url('bground5.jpg');
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+  background-size:cover;
+  margin: 0;
+  padding: 0;
+  animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+h2, p {
+  margin: 20px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: purple;
+  display: flex;
+  justify-content: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 25px 30px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+ul li a:hover {
+  background-color: gray;
+  transform: translateY(-2px);
+}
+
+.content-center {
+  text-align: center;
+  animation: slideInDown 0.8s ease;
+}
+
+@keyframes slideInDown {
+  from {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+h1 {
+  color: white;
+  transition: all 0.3s ease;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+  animation: fadeInScale 1s ease;
+}
+
+@keyframes fadeInScale {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+h1:hover {
+  transform: scale(1.05);
+  text-shadow: 3px 3px 15px rgba(255, 255, 255, 0.5);
+}
+
+p {
+  font-family: Sans-serif;
+  color: white;
+  transition: all 0.3s ease;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+  animation: fadeIn 1s ease 0.3s both;
+}
+
+p:hover {
+  transform: translateY(-3px);
+  text-shadow: 2px 2px 10px rgba(255, 255, 255, 0.3);
+}
+
+.video-container {
+  display: inline-block;
+  margin: 20px;
+  animation: zoomIn 1s ease;
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+video {
+  width: 700px;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  border: 3px solid rgba(128, 0, 128, 0.3);
+}
+
+video:hover {
+  box-shadow: 0 15px 40px rgba(128, 0, 128, 0.6);
+  transform: scale(1.02);
+  border: 3px solid rgba(128, 0, 128, 0.6);
+}
+
+.home-link {
+  display: inline-block;
+  background-color: purple;
+  color: white;
+  padding: 12px 30px;
+  margin: 20px;
+  border: 2px solid purple;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 10px rgba(128, 0, 128, 0.3);
+}
+
+.home-link:hover {
+  background-color: white;
+  color: purple;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(128, 0, 128, 0.5);
+}
+
+</style>
+</head>
+<body>
+<div class="right-side">
+<ul style="font-family:arial;"><b>
+  <li><a href="homepage.html">Home Page</a></li>
+  <li><a href="aboutme.html">About me</a></li>
+  <li><a href="Experience.html">Experience</a></li>
+  <li><a href="education.html">Education</a></li>
+  <li><a href="family.html">Family</a></li>
+  <li><a href="gallery.html">Gallery</a></li>
+  <li><a href="video.html">Video</a></li>
+</ul>
+</b>
+</div>
+<br>
+
+<center class="content-center">
+<h1>VIDEO HIGHLIGHTS</h1>
+<p>Representatives as contingent for the Pontian District Office parade in conjunction with the 2025 Independence Day Celebration</p>
+
+<div class="video-container">
+<video width="700" controls>
+<source src="video_merdeka.mp4" type="video/mp4">
+</video>
+</div>
+<br>
+
+<div class="video-container">
+<video width="700" controls>
+<source src="video_merdeka 1.mp4" type="video/mp4">
+</video>
+</div>
+
+<p><a class="home-link" href="homepage.html">Home Page</a></p>
+</center>
+
+</body>
+</html>

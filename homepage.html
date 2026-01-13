@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Welcome to Najwa's Website</title>
+<style>
+body{
+  background-image:url('bground5.jpg');
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+  background-size:cover;
+  margin: 0;
+  padding: 0;
+  animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+h2, p {
+  margin: 20px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color:purple;
+  display: flex;
+  justify-content: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+ul li {
+  float:left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 25px 30px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+ul li a:hover {
+  background-color: gray;
+  transform: translateY(-2px);
+}
+
+.content-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 70px;
+  animation: slideInLeft 1s ease;
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.text-content {
+  margin-left: 60px;
+  background-color: rgba(0, 0, 0, 0.3);
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.text-content h1 {
+  transition: all 0.3s ease;
+}
+
+.text-content h1:hover {
+  transform: translateX(10px);
+  text-shadow: 3px 3px 15px rgba(255, 255, 255, 0.5);
+}
+
+.welcome-text {
+  color:white;
+  font-size: 30px;
+  font-family:georgia;
+  animation: fadeInDown 1s ease 0.3s both;
+}
+
+@keyframes fadeInDown {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.main-text {
+  color:white;
+  font-family:sans-serif;
+  font-size:45px;
+  animation: fadeInDown 1s ease 0.5s both;
+}
+
+.description {
+  color:white;
+  font-family:arial;
+  animation: fadeInDown 1s ease 0.7s both;
+  transition: all 0.3s ease;
+}
+
+.description:hover {
+  transform: translateX(5px);
+  text-shadow: 2px 2px 10px rgba(255, 255, 255, 0.3);
+}
+
+.start-button {
+  width:85px;
+  height:58px;
+  border-radius:35px;
+  background: linear-gradient(135deg, pink, #ff9ec9);
+  border:none;
+  cursor:pointer;
+  font-size:15px;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 20px rgba(255, 192, 203, 0.5);
+  animation: pulse 2s ease-in-out infinite;
+  margin-top: 10px;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 5px 20px rgba(255, 192, 203, 0.5);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 8px 30px rgba(255, 192, 203, 0.8);
+  }
+}
+
+.start-button:hover {
+  transform: scale(1.1);
+  background: linear-gradient(135deg, #ff9ec9, #ffb3d9);
+  box-shadow: 0 10px 35px rgba(255, 192, 203, 0.8);
+}
+
+.start-button p {
+  margin: 0;
+  padding: 0;
+}
+
+.start-button a {
+  text-decoration: none;
+  color: purple;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.start-button:hover a {
+  color: #5a189a;
+}
+
+.profile-image {
+  width: 514px;
+  height: 565px;
+  mask-image: linear-gradient(to right, transparent, black 20%);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 20%);
+  animation: slideInRight 1.2s ease;
+  filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.5));
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+</style>
+</head>
+<body> 
+<ul style="font-family:arial;"><b>
+  <li><a href="homepage.html">Home Page</a></li>
+  <li><a href="aboutme.html">About me</a></li>
+  <li><a href="Experience.html">Experience</a></li>
+  <li><a href="education.html">Education</a></li>
+  <li><a href="family.html">Family</a></li>
+  <li><a href="gallery.html">Gallery</a></li>
+  <li><a href="video.html">Video</a></li>
+</ul>
+</b>
+
+<div class="content-wrapper">
+    <div class="text-content">
+        <h1 class="welcome-text">Welcome to My Website !</h1>
+        <h1 class="main-text">NAVIGATE THROUGHT THIS SITE</h1>
+        <h1 class="main-text">TO KNOW MORE ABOUT</h1>
+        <h1 class="main-text">MY JOURNEY</h1>
+        <p class="description">A brief introduction to who I am and what I do</p>
+        <button class="start-button"><p><a href="aboutme.html">Start</a></p></button>
+    </div>
+    <img src="mypicture 1.jpg" class="profile-image">
+</div>
+
+</body>
+</html>

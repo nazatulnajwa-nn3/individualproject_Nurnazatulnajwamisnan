@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Welcome to Najwa's Website</title>
+<style>
+body {
+ background-color: #F6F1F8;
+ margin: 0;
+ padding: 0;
+ animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+h2, p {
+  margin: 20px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: purple;
+  display: flex;
+  justify-content: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 25px 30px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+ul li a:hover {
+  background-color: gray;
+  transform: translateY(-2px);
+}
+
+#border{
+  border: 2px solid #260656;
+  padding: 10px;
+  border-top-right-radius: 25px;
+  margin: 2px;
+  background-color:purple;
+  color:white;
+  transition: all 0.3s ease;
+  animation: slideInRight 0.8s ease;
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+#border:hover {
+  transform: scale(1.02);
+  box-shadow: 0 5px 15px rgba(128,0,128,0.4);
+}
+
+table.center-table, th, td {
+  border: 2px solid black;
+  border-collapse: separate;
+  font-family: sans-serif;
+  margin: auto;
+}
+
+table.center-table {
+  width: auto;
+}
+
+table.center-table {
+  animation: fadeInUp 1s ease;
+}
+
+@keyframes fadeInUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+table.center-table tr {
+  transition: all 0.3s ease;
+}
+
+table.center-table tr:hover {
+  background-color: #c9aee0 !important;
+  transform: scale(1.01);
+}
+
+table.center-table th {
+  transition: all 0.3s ease;
+}
+
+table.center-table th:hover {
+  background-color: #b89dd3;
+}
+
+table.center-table td {
+  transition: all 0.3s ease;
+}
+
+.container {
+  position: relative;
+  display: inline-block;
+  animation: zoomIn 0.8s ease;
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.container img {
+  width: 100%;
+  display: block;
+  transition: all 0.3s ease;
+}
+
+.container img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(128,0,128,0.3);
+}
+
+table img {
+  transition: all 0.3s ease;
+  border-radius: 5px;
+}
+
+table img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+h2 {
+  transition: all 0.3s ease;
+}
+
+h2:hover {
+  transform: scale(1.02);
+}
+
+.right-link {
+  text-align: right;
+  margin-right: 20px;
+  margin-top: 20px;
+}
+
+.right-link a {
+  display: inline-block;
+  background-color: purple;
+  color: white;
+  padding: 12px 30px;
+  margin: 5px;
+  border: 2px solid purple;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 10px rgba(128,0,128,0.3);
+}
+
+.right-link a:hover {
+  background-color: white;
+  color: purple;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(128,0,128,0.5);
+}
+</style>
+</head>
+<body>
+<div class="right-side">
+<ul style="font-family:arial;"><b>
+  <li><a href="homepage.html">Home Page</a></li>
+  <li><a href="aboutme.html">About me</a></li>
+  <li><a href="Experience.html">Experience</a></li>
+  <li><a href="education.html">Education</a></li>
+  <li><a href="family.html">Family</a></li>
+  <li><a href="gallery.html">Gallery</a></li>
+  <li><a href="video.html">Video</a></li>
+</ul>
+</b>
+</div>
+<br>
+
+<div id="border">
+  <h1 style="margin-left:80px;">WORK EXPERIENCE</h1>
+</div>
+
+<div class="container">
+  <img src="pic job.jpg" alt="job" width="290" height="390">
+</div><br>
+
+<center>
+<h2 style="font-family:sans-serif; background-color:purple; color: white;">Among the work experiences I have had:</h2>
+
+<table class="center-table" style="background-color: #D2B9E6; font-family: sans-serif; width:"100%">
+  <tr>
+    <th style="color: #2B143C;">&#x25C8; INDUSTRIAL TRAINING</th>
+    <th style="color: #2B143C;">&#x25C8; RAYA CAKE MAKER'S ASSISTANT</th>
+  </tr>
+  <tr>
+    <td><ins>Internship student at Pejabat Daerah Pontian(27 Julai-19 September 2025)</ins>
+    <ol>
+    <li>Be the secretariat in every program that takes place</li><br>
+    <li>Sort each form and letter according to its category</li><br>
+    <li>Make sure every letter received has been entered into the system</li><br>
+    <li>Conduct a site visit to the location where the program will be conducted</li><br>
+    </ol><br>
+    <center>
+    <img src="pic 15.jpg" alt="job" width="490" height="335">
+    </center>
+    </td>
+    
+    <td><ins>D'OLI bakery(Partime)</ins>
+    <ol>
+    <li>Measure the mixture measurements are correct</li><br>
+    <li>Achieve production targets within a day</li><br>
+    <li>Restock every sale purchased</li><br>
+    <li>Maintains the same taste and manufacturing</li><br>
+    <li>Pursue manufacturing targets requested by customers</li>
+    </ol><br>
+    <center>
+    <img src="pic 16.jpg" alt="job" width="290" height="335">
+    </center>
+    </td>
+  </tr>
+</table>
+</center>
+
+<div class="right-link">
+<a href="aboutme.html">Back</a>
+<a href="education.html">Next</a>
+</div>
+
+</body>
+</html>

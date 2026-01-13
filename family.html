@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="family" content="width=device-width, initial-scale=1">
+<title>Welcome to Najwa's Website</title>
+<style>
+body {
+ background-color: #F6F1F8;
+ margin: 0;
+ padding: 0;
+ animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+h2, p {
+  margin: 20px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: purple;
+  display: flex;
+  justify-content: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 25px 30px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+ul li a:hover {
+  background-color: gray;
+  transform: translateY(-2px);
+}
+
+div.scroll-container {
+  background: linear-gradient(135deg, #371F41, #5a189a);
+  overflow: auto;
+  white-space: nowrap;
+  padding: 15px;
+  animation: slideIn 0.8s ease;
+  border-radius: 15px;
+  margin: 20px;
+  box-shadow: 0 10px 30px rgba(87, 24, 154, 0.4);
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+div.scroll-container img {
+  padding: 4px;
+  transition: all 0.4s ease;
+  border-radius: 15px;
+  border: 3px solid rgba(255, 255, 255, 0.2);
+}
+
+div.scroll-container img:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 15px 35px rgba(255, 255, 255, 0.4);
+  filter: brightness(1.1);
+  border: 3px solid rgba(255, 255, 255, 0.6);
+}
+
+h1 {
+  transition: all 0.3s ease;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+h1:hover {
+  text-shadow: 3px 3px 10px rgba(128, 0, 128, 0.5);
+  transform: scale(1.02);
+}
+
+h1[style*="background-color: purple"] {
+  animation: slideInLeft 0.8s ease;
+  background: linear-gradient(135deg, purple, #9d4edd) !important;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 20px;
+  box-shadow: 0 8px 25px rgba(128, 0, 128, 0.4);
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+p {
+  transition: all 0.3s ease;
+}
+
+p:hover {
+  transform: translateX(5px);
+  color: purple;
+}
+
+table.center-table, th, td {
+  border: 2px solid #9d4edd;
+  border-collapse: collapse;
+  font-family: sans-serif;
+  margin: auto;
+  background-color: #E0AAFF;
+  color: #240046;
+  font-size: 18px;
+}
+
+table.center-table {
+  animation: fadeInUp 1s ease;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 35px rgba(128, 0, 128, 0.3);
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+@keyframes fadeInUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+table.center-table tr {
+  transition: all 0.3s ease;
+}
+
+table.center-table tr:hover {
+  background-color: #d4a5f5 !important;
+  transform: scale(1.01);
+  box-shadow: 0 5px 15px rgba(128, 0, 128, 0.2);
+}
+
+table.center-table th {
+  transition: all 0.3s ease;
+}
+
+table.center-table th:hover {
+  background-color: #7b2cbf !important;
+}
+
+table.center-table td {
+  transition: all 0.3s ease;
+}
+
+table.center-table td ol li {
+  transition: all 0.3s ease;
+}
+
+table.center-table td ol li:hover {
+  transform: translateX(5px);
+  color: purple;
+}
+
+::marker {
+  font-size: 17px;
+  color: red;
+}
+
+.right-link {
+  text-align: right;
+  margin-right: 20px;
+  margin-top: 20px;
+}
+
+.right-link a {
+  display: inline-block;
+  background-color: purple;
+  color: white;
+  padding: 12px 30px;
+  margin: 5px;
+  border: 2px solid purple;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 10px rgba(128,0,128,0.3);
+}
+
+.right-link a:hover {
+  background-color: white;
+  color: purple;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(128,0,128,0.5);
+}
+
+</style>
+</head>
+<body style="font-family:sans-serif;">
+<div class="right-side">
+<ul style="font-family:arial;"><b>
+  <li><a href="homepage.html">Home Page</a></li>
+  <li><a href="aboutme.html">About me</a></li>
+  <li><a href="Experience.html">Experience</a></li>
+  <li><a href="education.html">Education</a></li>
+  <li><a href="family.html">Family</a></li>
+  <li><a href="gallery.html">Gallery</a></li>
+  <li><a href="video.html">Video</a></li>
+</ul>
+</b>
+</div>
+
+<h1 style="text-align: center; font-family:none; sans-serif;">OUR FAMILY</h1>
+<div class="scroll-container">
+  <img src="family 2.jpg" alt="Cinque Terre" width="440" height="400">
+  <img src="family 5.jpg" alt="Forest" width="500" height="400">
+  <img src="family 3.jpg" alt="Northern Lights" width="490" height="400">
+  <img src="family 1.jpg" alt="Mountains" width="500" height="400">
+</div>
+
+<h1 style="background-color: purple; color:white; text-align: center;">Welcome to my family</h1>
+<p style="text-align: center;">This page shares a little about my family background. My family consists of 5 members, namely father, mother, sister and younger brother.</p>
+<p style="text-align: center;">In addition, I have three siblings and I am the second child.</p>
+<p style="text-align: center;">A little background information about my family:</p>
+
+<table class="center-table" style="width:70%">
+  <tr>
+    <th style="background-color: purple; color: white;">Father</th>
+    <th style="background-color: purple; color: white;">Mother</th>
+  </tr>
+  <tr>
+	<td><ol>
+	<li>Name: Misnan bin Abas</li><br>
+	<li>Age: 55 years old</li><br>
+	<li>Accupation: Mechanics</li><br>
+	<li>Hobby: Fishing</li><br>
+	<li>Speacial date: 2 July 1970</li>
+	</ol></td>
+	
+	<td><ol>
+	<li>Name: Jumiaton binti Jabar</li><br>
+	<li>Age: 52 years old</li><br>
+	<li>Accupation: Housewife</li><br>
+	<li>Hobby: Cooking</li><br>
+	<li>Speacial date: 24 August 1973</li>
+	</ol></td>
+  </tr>
+  <tr>
+    <th style="background-color: purple; color: white;">Sister</th>
+    <th style="background-color: purple; color: white;">Younger brother</th>
+  </tr>
+  <tr>
+	<td><ol>
+	<li>Name: Nurul Syahirah binti Misnan</li><br>
+	<li>Age: 22 years old</li><br>
+	<li>Accupation: Clerk</li><br>
+	<li>Hobby: Food Hunting</li><br>
+	<li>Speacial date: 1 January 2003</li>
+	</ol></td>
+	
+	<td><ol>
+	<li>Name: Muhammad Zuhairi bin Misnan</li><br>
+	<li>Age: 18 years old</li><br>
+	<li>Accupation: Operator</li><br>
+	<li>Hobby: Playing football</li><br>
+	<li>Speacial date: 27 February 2007</li>
+	</ol></td>
+  </tr>
+</table>
+
+<div class="right-link">
+<a href="education.html">Back</a>
+<a href="gallery.html">Next</a>
+</div>
+
+</body>
+</html>
